@@ -1,6 +1,6 @@
-# RePD
+# RePD: Reliable Pseudo-label Construction and Dynamic Inference for Transductive Zero-shot Aspect-based Sentiment Quadruple Prediction
 
-RePD is a cooperative framework for **transductive zero-shot Aspect Sentiment Quadruple Prediction (ASQP)**. It extracts the aspect term, aspect category, sentiment polarity, and opinion term from a review.
+<a href="https://ieeexplore.ieee.org/abstract/document/11690481">RePD</a> is a cooperative framework for **transductive zero-shot Aspect Sentiment Quadruple Prediction (ASQP)**. It extracts the aspect term, aspect category, sentiment polarity, and opinion term from a review.
 
 ![Overview of the RePD framework](framework.png)
 
@@ -59,3 +59,23 @@ For each run, keep `--k` and `--q` consistent. Results are saved in a directory 
 ## Acknowledgments
 
 RePD uses the SPRING AMR parser made available through AMRLib. [SPRING](https://github.com/SapienzaNLP/spring) · [AMRLib](https://github.com/bjascob/amrlib)
+
+## Cite
+
+```
+@ARTICLE{11690481,
+  author={Lu, Heng-yang and Jiang, Yun-fan and Liu, Tian-ci and Fang, Wei and Wang, Chongjun},
+  journal={IEEE Transactions on Affective Computing}, 
+  title={RePD: Reliable Pseudo-label Construction and Dynamic Inference for Transductive Zero-shot Aspect-based Sentiment Quadruple Prediction}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-15},
+  keywords={Modeling;Labeling;Large language models;Poles and zeros;Computational linguistics;Conferences;Refining;Construction;Sentiment analysis;Filtering;Prompt Engineering;Large Language Model;Transductive zero-shot learning;Aspect-based Sentiment Quadruple Prediction},
+  doi={10.1109/TAFFC.2026.3733678}}
+```
+
+Contact: jiangyunfan@stu.jiangnan.edu.cn
+
+If you encounter any difficulties or problems while using our code, please feel free to contact us. If you find our paper or code helpful, please give us a like. ❤️
+
